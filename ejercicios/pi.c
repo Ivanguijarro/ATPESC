@@ -10,9 +10,14 @@ int main(){
 
     step = 1.0/(double)num_steps;
     
+    double tdata = omp_get_wtime(); // Como MPI_Wtime();
+
     for (i=0;i<num_steps;i++){
         x = (i+0.5)*step;
         sum = sum + 4.0/(1.0+x*x);
     }
     pi = step * sum;
+
+    tdata = omp_get_wtime() - tdata;
+    printf("pi = %f in %f secs\n", pi, tdata);
 }

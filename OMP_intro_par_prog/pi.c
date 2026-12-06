@@ -24,8 +24,6 @@ int main ()
 	  double start_time, run_time;
 
 	  step = 1.0/(double) num_steps;
-
-        	 
 	  start_time = omp_get_wtime();
 
 	  for (i=1;i<= num_steps; i++){

@@ -56,7 +56,7 @@ int main ()
 	  pi = step * sum;
 	  run_time = omp_get_wtime() - start_time;
 	  printf("\n pi is %f in %f seconds and %d threads\n",pi,run_time,i);
-}
+	}
 }	  
 
 
